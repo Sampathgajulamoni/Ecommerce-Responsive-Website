@@ -1256,9 +1256,13 @@ footer .copyright{
 
 
 
+@media screen and (max-width:320px){
+#feature .fe-box {
+    width: 130px;
+    margin: 0 0 15px 0;
+}
 
-
-
+}
 
 
 
